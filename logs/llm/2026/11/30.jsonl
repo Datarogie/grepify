@@ -1,0 +1,2 @@
+{"run_id":"20261130T093311Z-2010e3","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3531,"tokens_out":2763,"status":"ok","created_at":"2026-11-30T09:33:12+00:00"}
+{"run_id":"20261130T093311Z-2010e3","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":14,"tokens_in":1988,"tokens_out":1202,"status":"ok","created_at":"2026-11-30T09:33:24+00:00"}
