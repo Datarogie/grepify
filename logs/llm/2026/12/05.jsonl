@@ -2,3 +2,7 @@
 {"run_id":"20261205T085152Z-609663","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3434,"tokens_out":2159,"status":"ok","created_at":"2026-12-05T08:52:06+00:00"}
 {"run_id":"20261205T085152Z-609663","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3434,"tokens_out":2661,"status":"ok","created_at":"2026-12-05T08:52:11+00:00"}
 {"run_id":"20261205T085152Z-609663","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":1686,"tokens_out":1332,"status":"ok","created_at":"2026-12-05T08:52:18+00:00"}
+{"run_id":"20261205T211247Z-d31673","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3636,"tokens_out":2126,"status":"ok","created_at":"2026-12-05T21:12:49+00:00"}
+{"run_id":"20261205T211247Z-d31673","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3908,"tokens_out":2113,"status":"ok","created_at":"2026-12-05T21:12:53+00:00"}
+{"run_id":"20261205T211247Z-d31673","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3908,"tokens_out":2835,"status":"ok","created_at":"2026-12-05T21:12:58+00:00"}
+{"run_id":"20261205T211305Z-5d843d","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":2505,"tokens_out":258,"status":"ok","created_at":"2026-12-05T21:13:08+00:00"}
