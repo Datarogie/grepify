@@ -1,0 +1,19 @@
+{
+  "run_id": "20261208T025214Z-b903b5",
+  "command": "digest",
+  "started_at": "2026-12-08T02:52:14+00:00",
+  "finished_at": "2026-12-08T02:52:23+00:00",
+  "ok": true,
+  "counts": {
+    "categories": 2,
+    "category_periods_considered": 2,
+    "digests_generated": 1,
+    "digests_already_present": 0,
+    "categories_skipped": 1,
+    "categories_template": 0
+  },
+  "durations_ms": {},
+  "notes": [
+    "skipped (< 10 items): data-eng"
+  ]
+}
