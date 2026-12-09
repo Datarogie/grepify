@@ -4,3 +4,10 @@
 {"run_id":"20261208T025110Z-16770d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":24,"tokens_in":3484,"tokens_out":2250,"status":"ok","created_at":"2026-12-08T02:51:51+00:00"}
 {"run_id":"20261208T025204Z-e44597","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":2220,"tokens_out":343,"status":"ok","created_at":"2026-12-08T02:52:07+00:00"}
 {"run_id":"20261208T025214Z-b903b5","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":20,"tokens_in":4948,"tokens_out":402,"status":"ok","created_at":"2026-12-08T02:52:18+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3259,"tokens_out":2102,"status":"ok","created_at":"2026-12-08T23:59:17+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3259,"tokens_out":2120,"status":"ok","created_at":"2026-12-08T23:59:21+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3468,"tokens_out":2174,"status":"ok","created_at":"2026-12-08T23:59:26+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3570,"tokens_out":2624,"status":"ok","created_at":"2026-12-08T23:59:30+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3486,"tokens_out":2181,"status":"ok","created_at":"2026-12-08T23:59:36+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3473,"tokens_out":2752,"status":"ok","created_at":"2026-12-08T23:59:52+00:00"}
+{"run_id":"20261208T235916Z-83c87d","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":13,"tokens_in":1861,"tokens_out":1147,"status":"ok","created_at":"2026-12-08T23:59:58+00:00"}
