@@ -1,0 +1,6 @@
+{"run_id":"20261213T050738Z-e49a2b","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3486,"tokens_out":2137,"status":"ok","created_at":"2026-12-13T05:07:39+00:00"}
+{"run_id":"20261213T050738Z-e49a2b","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":25,"tokens_in":3506,"tokens_out":2709,"status":"ok","created_at":"2026-12-13T05:07:44+00:00"}
+{"run_id":"20261213T050738Z-e49a2b","purpose":"extract","model":"gemini-3.5-flash-lite","input_items":18,"tokens_in":3034,"tokens_out":1892,"status":"ok","created_at":"2026-12-13T05:07:50+00:00"}
+{"run_id":"20261213T050755Z-1f7d7b","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":3343,"tokens_out":275,"status":"ok","created_at":"2026-12-13T05:07:57+00:00"}
+{"run_id":"20261213T050755Z-1f7d7b","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":2763,"tokens_out":320,"status":"ok","created_at":"2026-12-13T05:07:59+00:00"}
+{"run_id":"20261213T050755Z-1f7d7b","purpose":"digest","model":"gemini-3.5-flash-lite","input_items":12,"tokens_in":2785,"tokens_out":288,"status":"ok","created_at":"2026-12-13T05:08:02+00:00"}
