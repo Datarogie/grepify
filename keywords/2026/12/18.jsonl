@@ -202,3 +202,525 @@
 {"item_id":"1ad7fa66ac1c04ecb712c430592b718391c29f3d34164c026c285e8204f037cb","keyword":"cyberattacks","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T06:19:11+00:00"}
 {"item_id":"1ad7fa66ac1c04ecb712c430592b718391c29f3d34164c026c285e8204f037cb","keyword":"data breach","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T06:19:11+00:00"}
 {"item_id":"1ad7fa66ac1c04ecb712c430592b718391c29f3d34164c026c285e8204f037cb","keyword":"hackers","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T06:19:11+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"paperwork returning migrants","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"returning migrants","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"paperwork returning","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"hiring should start","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"skills companies","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"returning","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"missing paperwork","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"49b48f1e5232a2deae48a9efe1f7dffedee0da25d58aaedf736832fd4ad414bb","keyword":"paperwork","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"chatgpt-based tool watches","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"openai ’s skydive","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"operate desktop software","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"skydive ai model","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"mac desktop","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"real time","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"time the chatgpt-based","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"94d441593b478b5e8fa624459790668c81b2d2cb10fb7d66adb759785e13ee1e","keyword":"chatgpt-based tool","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"ceo melanie perkins","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"canva ceo melanie","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"melanie perkins explains","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"ceo melanie","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"melanie perkins","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"canva ceo","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"perkins explains","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e02f398b5fdea538c3dc5084837d50fb8efca802738c9b3a941da5bdd87f5f88","keyword":"era after cutting","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"ai-powered exoskeletons researchers","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"transform physical labor","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"abu dhabi","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"developing intelligent wearables","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"medical rehabilitation","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"exoskeletons researchers","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"physical labor","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d8e59ad14c1febef51175af5a16d1dc2aeea011a658afe87a1a913cf4dabef77","keyword":"researchers in abu","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"china has complicated","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"safety faces","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"faces an uphill","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"uphill battle","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"battle the escalating","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"escalating rivalry","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"complicated efforts","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a17f4a75a16221e37da4e39bf735acf6b9e75a43c21a2caa8f06c29a1aa56069","keyword":"efforts to rein","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"trump presses","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"competing priorities","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"energy production","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"innovation the agenda","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"agenda is aimed","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"aimed at promoting","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"promoting collaboration","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7c77d5b673c51893c6f37a85952ac1954fa4cf5ddc9df3c8ddaaf2d6cedcaa4d","keyword":"collaboration and unity","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"apple ’s lunch","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"eat apple","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"openai just eat","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"apple","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"lunch","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"interacting with computers","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"skydive","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6795200dea1304d2b91ccd4c4732777d881a427894a20c8991bcbe6ae1533442","keyword":"openai","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"generation of philanthropists","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"boom is minting","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"philanthropists","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"silicon valley","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"boom","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"minting","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"generation","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bcbac678c428921484e85e7660aab0315f8e6b9a991ed9a0275515688a924bc","keyword":"fund","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"n’t sleep","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"agents do n’t","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"steps to regain","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"regain control","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"sleep","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"control","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"agents","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c7274f754e2561e147638d5cae51b628c5572c9ea956aac58a77be241d6eb78d","keyword":"n’t","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"creative work","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"economy will run","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"run on university-trained","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"university-trained skills","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"humans will remain","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"remain central","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"central to creative","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0e69caaa4daa12185eae668d807ed00347ebc2b598cc93d57860b462c570bbf0","keyword":"work","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"safety clem delangue","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"face ’s ceo","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"clem delangue","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"hugging face","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"ceo raises","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"safety clem","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"raises a disturbing","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"53690e295c0bae905b8df3f3efdfe4ca62526aca7498eeb8613c7fa70e98d7cd","keyword":"disturbing question","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"billion openai deal","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"billion openai","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"revenue is soaring","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"openai deal","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"risky ai bet","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"bet the database","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"database giant","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2e118d20ce2d663aa1a30d34c6dde99fa45b64674f50a27b1923d86c199ae2d3","keyword":"giant ’s cloud","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"nvidia scandal","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"howard lutnick","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"trump administration counterparts","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"chips to china","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"nvidia","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"commerce secretary blamed","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"blamed his trump","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b6b65b32dc0d56f00e7c36e8453dfe351f7a8ce0487bca5913835396fced2e5","keyword":"trump administration","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"turn customer research","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"on-brand emails","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"marketing plugin","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"turn customer","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"customer research","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"research into campaign","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"ads","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8d6890c6ff2395018f7e5661d9a311ffa3e30d458358ae9e2c699de6116d8bde","keyword":"chatgpt for marketing","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"google pushed gemini","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"ftc complaint alleges","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"pushed gemini","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"ftc complaint","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"internal safety warnings","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"gemini to children","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"gemini to kids","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6fa00288a6410ba07a4f5498a5a10350308c678b93d7e89aa3bd6b5524409ad1","keyword":"google pushed","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"fast weight external","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"weight external memory","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"long story yielded","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"weight external","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"fast weight","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"external memory","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"story yielded","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"db2e301c39014ffedeb54b221d602803e2d8c95e50dd7742df5c6f4245f73b6b","keyword":"correct answers","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"latest llm releases","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"llm releases","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"fixed this plugin","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"plugin for compatibility","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"existing openai codex","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"latest llm","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"release","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f6d1f212a88fe59cdfe8901c862340008699954da8c1e8c02edb56df70a1cd44","keyword":"releases","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"open weights","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"rust inference","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"laptop memory mistral","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"memory mistral","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"locally in rust","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"run locally","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"rust","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"b01de97f61ce90896298d5db0e280aa25f1a82d5198981af6b72451fe6b8d924","keyword":"mistral","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"prophets","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"recognise","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"deeds","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"words","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"promised human control","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"human control","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"leaders promised human","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"50d80dfdc78342f773acd3ad6b427ed218780fb628b841d73acc95583f6442a3","keyword":"shape future generations","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"santa barbara-based lucidean","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"data centers insider","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"data bottleneck inside","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"move data inside","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"socratic partners","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"data centers","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"insider brief santa","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"24001802781385ca6981c162cbb84556f13301406b7043cd8542b8b2c5ed746d","keyword":"santa barbara-based","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"meta adds image","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"video generation","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"ceo mark zuckerbergannounced","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"consumer ai agent","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"meta adds","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"adds image","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"agent muse","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7bb6c1c7b420caa6f9d231c49253c1a136ccc2bd1cd811005f16cc40d1f31e1f","keyword":"meta superintelligence labs","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"commerce secretary howard","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"senate panel indictments","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"chip diversion probe","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"diversion probe commerce","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"probe commerce secretary","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"secretary howard lutnick","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"howard lutnick testified","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a41470ff77279227aa321e0f413ce63742bb4fd6eb4b3df50314fc9a8370dd07","keyword":"housing and urban","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"york offers micron","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"plant micron plans","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"packaging plant micron","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"package memory chips","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"york offers","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"chip packaging plant","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"offers micron","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6c1f5222c61cadcb8fb2797de20eb92e598be8514c7f123e41a0e26c30efaa8f","keyword":"micron plans","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"openai built intelligent","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"built intelligent","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"server-side compiler","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"client runtime","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"learn how openai","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"chatgpt learn","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"response format","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4aee94a91104332f0c52b2eb00970fbbb46f06494c965df3878eb4011e8e2378","keyword":"platform-native renderers","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"brings full-duplex video","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"openai api","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"full-duplex video","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"brings full-duplex","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"api","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"introducing","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"full-duplex","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9548b3ab41ff440ab72fca220f0e252b844538a41aa9a087fc1c1b9c160acc95","keyword":"video","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"plain english","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"uipath delegate learn","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"uipath delegate","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"automate repetitive tasks","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"install uipath delegate","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"automate repetitive","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"computer using plain","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"187230d153dffa4eab6e1c4280a8904224a9b0f31bbf903c1e54eb6a905e8b0d","keyword":"uipath delegate 1:19","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"thinking machines lab","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"interaction thinking machines","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"inkling interaction thinking","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"machines lab opens","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"limited public preview","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"thinking machines","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"machines lab","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2efd2c471ed15691869f671e2be216972109e7cd7e48eef7bfdca18901e7b43","keyword":"inkling interaction","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"unlike previous methods","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"unlike previous","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"hang xu unlike","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"big and complex","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"broad and complex","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"complex products","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"previous methods","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8c4bc06192923c8a795738ecc295a88f6e4a5f6569de6ca193148b1c3a430f96","keyword":"methods of building","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"minister andy burnham","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"prime minister andy","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"goal prime minister","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"burnham backs","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"andy burnham","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"prime minister","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"minister andy","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"30e1f1e9f00da9c8f6287201d25deb8db813fda260ed306d9b5aa29e69665ff7","keyword":"goal prime","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"police seek cybercab","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"seek cybercab crash","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"texas police seek","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"cybercab crash footage","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"cybercab crash","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"asked tesla","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"seek cybercab","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"037a5f87f803d2e18ff79a4ddf4d06d4f449091ccfbd5fbe8e59f75a26a165d2","keyword":"texas police","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"market model counts","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"changed cloud","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"cloud giants","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"model counts","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"market model","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"software platforms","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"cloud and software","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2dfe5fa335728249b39592a3a896f8326e53ed77f09f8419cec6f97c5c885de","keyword":"cloud","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"python","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"faster python","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"ignore the haters","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"sick of hearing","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"’re as sick","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"slow","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"faster","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"20cdc31746bc2011539defbf52a3274b26a88aad2bd781fe9deb86b47019a1d8","keyword":"python faster","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"tense contract renegotiations","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"changing face","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"past two decades","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"decades of advising","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"cloud strategies","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"cloud","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"enterprise","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"8e52d6b8bb03d70dabe0123f9eb2b5b262811b24cafba673e4138e460db41382","keyword":"advising enterprises","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"price of naivety","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"automated security audit","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"security audit exceeds","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"naivety who pays","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"exceeds its authority","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"audit exceeds","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"study examines decepticon","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"bc2791a5447f474d91ff71156e5efd8d840633b47ce1b9edc12b0cc9dfcdd1a1","keyword":"automated security","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"server rack twenty","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"singapore server rack","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"rack twenty computers","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"singapore house living","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"living human neurons","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"server rack","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"rack twenty","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7a508b5306def93941a7332e97ee7c4149b6eae2a68046d2a741efb04533d487","keyword":"house living human","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"structure-based prediction","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"make the shortlist","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"signalling across evolution","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"kinase signalling","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"kinase make","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"alphafold kinome found","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"alphafold kinome","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"35f0e9a21e23e4b3fbd8d1bd6d3cc2fafb5eb4c07b32953e1644aea84ef9b6b6","keyword":"structure-based","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"shadow war western","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"war western officials","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"western officials predict","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"artificial intelligence grows","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"europe struggles","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"struggles to stop","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"stop russia","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"7b91feeebd86366bf79cf9fea7cf3cbe6d95daa9af7dc2fbeb09704370fc2043","keyword":"russia ’s shadow","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"claude digs","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"digs up biology","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"biology ’s hidden","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"hidden secrets","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"claude","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"questions","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"digs","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"41993efa718b5360bceecc6630390c1e2cac398f3f1273d164bca4a30f23390d","keyword":"biology","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"scientific research","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"research","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"research is fraudulent","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"expose","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"scientific","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"fraudulent","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"plagued research","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a70c779e46440a34c0541cc259077e96dce8bce6f0961b3aa84ef58b921da603","keyword":"longer afford","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"polyamorous ai researcher","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"top-secret clearance","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"’re honest","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"n’t care","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"mom finds","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"clearance","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"experts","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"6a183ad4daab6e17028f3a5f5bfbc37a564a0e790c0a9a142d214a21ad173804","keyword":"polyamorous","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"inbox","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"google","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"google workspace setup","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"business-connected google workspace","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"officially invaded","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"inside gmail","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"gmail","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5ce98446b64ae164f131981752e39eb57a6c680676b7684b6a6086db2a90684e","keyword":"personal google account","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"reveals surprising clues","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"scientists have developed","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"developed an ai-powered","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"brain health","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"aging scientists","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"surprising clues","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"clues about biological","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"75e805fb605bb42276496976544d38c0ad5cd5301f37f0232f3263e4bd9518f2","keyword":"reveals surprising","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"wired editors books","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"editors books force","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"picked by wired","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"wired editors","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"editors books","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"books force","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"books about technology","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"de23cc6f49ffc9da60fb93da62a5ec79242279eea2421252775479240abd9f1b","keyword":"power conflicts","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"surprising year","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"riemann theorem","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"tech","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"time last year","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"year","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"surprising","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"riemann","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"0dd0ec28d8a42b92fb409853d121c513589ed94d24ae02edd8d1a0a984de4765","keyword":"hypothesis","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"congress howard lutnick","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"trump administration infighting","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"testimony exposed trump","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"exposed trump administration","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"lawmakers demanding answers","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"left lawmakers demanding","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"defiance and blame","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2eae06a56b78869d6afef6fab6d2245b01ca2458b9efde12da636f98e316c805","keyword":"commerce secretary","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"mistral targets china","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"deepseek-level performance french","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"lower computing costs","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"claims deepseek-level performance","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"nano and flash","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"open-weight models developed","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"targets china","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a8ee01dfa1475a56adfa3ba25f3168af407aa131e53afef321347bc9aad44a82","keyword":"china ai dominance","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"motor group plans","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"data center plan","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"hyundai motor group","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"autonomous driving insider","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"hyundai expands investment","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"data center","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"support robotics","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"3e8254a21afa7cd2968af5a120a18cd0d4d366b4d014eab8fe6c4af24a599ec4","keyword":"autonomous driving","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"claude and chatgpt","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"media predictions","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"chatgpt gave","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"gave my forecasts","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"score but split","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"calls","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"claude","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d4d276a036e41205557fe0175a7da00b4219241a42b48a63d6769e67cbf98192","keyword":"predictions","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"coreweave is propping","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"propping","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"coreweave","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"feed microsoft","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"boom","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"collapses","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"microsoft","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c5567c7c95333f43ccfc1f153b6003f1810432d631293328c1554b7327465d7e","keyword":"nvidia","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"tech max read","rank":1,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"biggest tech stories","rank":2,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"erin griffith","rank":3,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"cory weinberg","rank":4,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"surprising year","rank":5,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"weinberg and jasmine","rank":6,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"jasmine sun","rank":7,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5bcbe9e7f002d25cbd31ff0a3b7b82ab309ec54b9cbeb5425f4b3ed3201c3f70","keyword":"sun to rank","rank":8,"method":"fallback","model":null,"extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2859102d7b7720a917b75e167896d38a304ea878f29c8f7acda969546d38492a","keyword":"duolingo","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2859102d7b7720a917b75e167896d38a304ea878f29c8f7acda969546d38492a","keyword":"ai first","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2859102d7b7720a917b75e167896d38a304ea878f29c8f7acda969546d38492a","keyword":"language learning app","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2859102d7b7720a917b75e167896d38a304ea878f29c8f7acda969546d38492a","keyword":"user retention","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2923e1a58152eca30703a31b060ca125d4da0cec4234fad7b29aac3544e959d","keyword":"ai startup","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2923e1a58152eca30703a31b060ca125d4da0cec4234fad7b29aac3544e959d","keyword":"series a funding","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2923e1a58152eca30703a31b060ca125d4da0cec4234fad7b29aac3544e959d","keyword":"permanent capital ventures","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2923e1a58152eca30703a31b060ca125d4da0cec4234fad7b29aac3544e959d","keyword":"venture capital","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"e2923e1a58152eca30703a31b060ca125d4da0cec4234fad7b29aac3544e959d","keyword":"startup revenue","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d53e767d73c367fda5cb8aa0a586ba6aa99b8fe71e585d94a3c9dd5ec2c43e3f","keyword":"lg electronics","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d53e767d73c367fda5cb8aa0a586ba6aa99b8fe71e585d94a3c9dd5ec2c43e3f","keyword":"physical ai","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d53e767d73c367fda5cb8aa0a586ba6aa99b8fe71e585d94a3c9dd5ec2c43e3f","keyword":"humanoid robotics","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d53e767d73c367fda5cb8aa0a586ba6aa99b8fe71e585d94a3c9dd5ec2c43e3f","keyword":"seoul national university","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d53e767d73c367fda5cb8aa0a586ba6aa99b8fe71e585d94a3c9dd5ec2c43e3f","keyword":"robotics research","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4662928e1277363fb4a81f2bd2c12aceae0a69897da373be8f5fe959fc60276a","keyword":"ai powerhour","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4662928e1277363fb4a81f2bd2c12aceae0a69897da373be8f5fe959fc60276a","keyword":"career skills","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"4662928e1277363fb4a81f2bd2c12aceae0a69897da373be8f5fe959fc60276a","keyword":"professional development","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"456ae499786c5efb8c940be0daba54129545800bff6446ce84cb5a9269a8d10a","keyword":"deep robotics","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"456ae499786c5efb8c940be0daba54129545800bff6446ce84cb5a9269a8d10a","keyword":"lynx p50","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"456ae499786c5efb8c940be0daba54129545800bff6446ce84cb5a9269a8d10a","keyword":"robot dog","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"456ae499786c5efb8c940be0daba54129545800bff6446ce84cb5a9269a8d10a","keyword":"quadruped robot","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d67e0c692b76cae963c897408cd049a5a35c97dc824da370e0be545b05a764dc","keyword":"forward deployed engineer","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d67e0c692b76cae963c897408cd049a5a35c97dc824da370e0be545b05a764dc","keyword":"enterprise ai adoption","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d67e0c692b76cae963c897408cd049a5a35c97dc824da370e0be545b05a764dc","keyword":"ai deployment","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"d67e0c692b76cae963c897408cd049a5a35c97dc824da370e0be545b05a764dc","keyword":"artificial intelligence","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f521182411dcf9089f504b1e9bda950c05b034869e8facd9dd4ef790a5fe97da","keyword":"alzheimers detection","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f521182411dcf9089f504b1e9bda950c05b034869e8facd9dd4ef790a5fe97da","keyword":"ai health screening","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f521182411dcf9089f504b1e9bda950c05b034869e8facd9dd4ef790a5fe97da","keyword":"dementia research","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"f521182411dcf9089f504b1e9bda950c05b034869e8facd9dd4ef790a5fe97da","keyword":"voice analysis","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"372d98f512c131418eac7d560b1c057c79507bdb69eae5b339901399d7388d63","keyword":"ticketing industry","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"372d98f512c131418eac7d560b1c057c79507bdb69eae5b339901399d7388d63","keyword":"sports teams","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"372d98f512c131418eac7d560b1c057c79507bdb69eae5b339901399d7388d63","keyword":"fan engagement","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"ce62393a97abf5dd5d80546f6d7c78970a3d22b5f8cd3fee554a6761917bc6ed","keyword":"cursor","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"ce62393a97abf5dd5d80546f6d7c78970a3d22b5f8cd3fee554a6761917bc6ed","keyword":"github copilot","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"ce62393a97abf5dd5d80546f6d7c78970a3d22b5f8cd3fee554a6761917bc6ed","keyword":"windsurf","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"ce62393a97abf5dd5d80546f6d7c78970a3d22b5f8cd3fee554a6761917bc6ed","keyword":"data science","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"ce62393a97abf5dd5d80546f6d7c78970a3d22b5f8cd3fee554a6761917bc6ed","keyword":"ai coding tools","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9cec3dfe95b9c9ddae34d00bcd89c9e5aafbef6f851654fc475b375fa8bd8c0b","keyword":"anthropic","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9cec3dfe95b9c9ddae34d00bcd89c9e5aafbef6f851654fc475b375fa8bd8c0b","keyword":"claude ai","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9cec3dfe95b9c9ddae34d00bcd89c9e5aafbef6f851654fc475b375fa8bd8c0b","keyword":"biology discoveries","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9cec3dfe95b9c9ddae34d00bcd89c9e5aafbef6f851654fc475b375fa8bd8c0b","keyword":"research grants","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"06099b8d38fb5214bdb67a30b266fefd1aa4020b764e3e61fdbd6cf6ef2633ec","keyword":"dario amodei","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"06099b8d38fb5214bdb67a30b266fefd1aa4020b764e3e61fdbd6cf6ef2633ec","keyword":"daniela amodei","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"06099b8d38fb5214bdb67a30b266fefd1aa4020b764e3e61fdbd6cf6ef2633ec","keyword":"anthropic","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"06099b8d38fb5214bdb67a30b266fefd1aa4020b764e3e61fdbd6cf6ef2633ec","keyword":"artificial intelligence","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"25503bd07a4eb8ece11c333a175365d0eae10f87f1694e482d7158ce557ec802","keyword":"ai infrastructure","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"25503bd07a4eb8ece11c333a175365d0eae10f87f1694e482d7158ce557ec802","keyword":"data centers","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"25503bd07a4eb8ece11c333a175365d0eae10f87f1694e482d7158ce557ec802","keyword":"gpus","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"25503bd07a4eb8ece11c333a175365d0eae10f87f1694e482d7158ce557ec802","keyword":"ai compute","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a66058442acc7c215d32789be0af77cf034beac4516dff65e78efd6522aeb77e","keyword":"connected ai","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a66058442acc7c215d32789be0af77cf034beac4516dff65e78efd6522aeb77e","keyword":"software integration","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a66058442acc7c215d32789be0af77cf034beac4516dff65e78efd6522aeb77e","keyword":"ai tooling","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a66058442acc7c215d32789be0af77cf034beac4516dff65e78efd6522aeb77e","keyword":"automation","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"95ffed489a3e3cfec914987359df1d75d23b39f71a4aa0e2b47e6de835dd4e52","keyword":"data science","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"95ffed489a3e3cfec914987359df1d75d23b39f71a4aa0e2b47e6de835dd4e52","keyword":"sql","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"95ffed489a3e3cfec914987359df1d75d23b39f71a4aa0e2b47e6de835dd4e52","keyword":"statistics","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"95ffed489a3e3cfec914987359df1d75d23b39f71a4aa0e2b47e6de835dd4e52","keyword":"business metrics","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2637676ce4c0d5d2e4881a25a3f7861cc30747dcd72b87e058f9fd536d8af39","keyword":"dark factories","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2637676ce4c0d5d2e4881a25a3f7861cc30747dcd72b87e058f9fd536d8af39","keyword":"atlassian","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2637676ce4c0d5d2e4881a25a3f7861cc30747dcd72b87e058f9fd536d8af39","keyword":"mike cannon brookes","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"a2637676ce4c0d5d2e4881a25a3f7861cc30747dcd72b87e058f9fd536d8af39","keyword":"automation","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1f5ce48b51f1c08a6edf8e1a1bbe79a483db042f09704f0c715a4568090ccd53","keyword":"openai","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1f5ce48b51f1c08a6edf8e1a1bbe79a483db042f09704f0c715a4568090ccd53","keyword":"chatgpt","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1f5ce48b51f1c08a6edf8e1a1bbe79a483db042f09704f0c715a4568090ccd53","keyword":"live video chat","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1f5ce48b51f1c08a6edf8e1a1bbe79a483db042f09704f0c715a4568090ccd53","keyword":"multimodal ai","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2dbfcc2b47dac97989178fe55e6b1ab72e845a5ccebd440a1f12bd6f66e4743c","keyword":"concerto biosciences","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2dbfcc2b47dac97989178fe55e6b1ab72e845a5ccebd440a1f12bd6f66e4743c","keyword":"microbial communities","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2dbfcc2b47dac97989178fe55e6b1ab72e845a5ccebd440a1f12bd6f66e4743c","keyword":"biotech startup","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2dbfcc2b47dac97989178fe55e6b1ab72e845a5ccebd440a1f12bd6f66e4743c","keyword":"microbiome","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5cf20cd260122ae780fe95fdd0cf4ffe8c82905217287a0e03fe5372877b432f","keyword":"ai chips","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5cf20cd260122ae780fe95fdd0cf4ffe8c82905217287a0e03fe5372877b432f","keyword":"kill switch","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5cf20cd260122ae780fe95fdd0cf4ffe8c82905217287a0e03fe5372877b432f","keyword":"chip security","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5cf20cd260122ae780fe95fdd0cf4ffe8c82905217287a0e03fe5372877b432f","keyword":"nvidia","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"5cf20cd260122ae780fe95fdd0cf4ffe8c82905217287a0e03fe5372877b432f","keyword":"us government","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"29da6a304a16bc65889eebabd27a838a52ccdf1aeec8563bdeb44953da94a6c1","keyword":"mistral 5","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"29da6a304a16bc65889eebabd27a838a52ccdf1aeec8563bdeb44953da94a6c1","keyword":"open weight models","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"29da6a304a16bc65889eebabd27a838a52ccdf1aeec8563bdeb44953da94a6c1","keyword":"enterprise licensing","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"29da6a304a16bc65889eebabd27a838a52ccdf1aeec8563bdeb44953da94a6c1","keyword":"mixture of experts","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"29da6a304a16bc65889eebabd27a838a52ccdf1aeec8563bdeb44953da94a6c1","keyword":"nvidia","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c1a41170bd970a9c577050d1845158b11a81e12009b23261701f6c434e80e690","keyword":"nvidia","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c1a41170bd970a9c577050d1845158b11a81e12009b23261701f6c434e80e690","keyword":"american capitalism","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c1a41170bd970a9c577050d1845158b11a81e12009b23261701f6c434e80e690","keyword":"corporate trust","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"c1a41170bd970a9c577050d1845158b11a81e12009b23261701f6c434e80e690","keyword":"economy","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2c32a794d9ce5ae5ae2f8b9b3c2959eb9fd778bdacba7d5556e1837086a6cb23","keyword":"gemini helium","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2c32a794d9ce5ae5ae2f8b9b3c2959eb9fd778bdacba7d5556e1837086a6cb23","keyword":"google gemini","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2c32a794d9ce5ae5ae2f8b9b3c2959eb9fd778bdacba7d5556e1837086a6cb23","keyword":"llm release","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2c32a794d9ce5ae5ae2f8b9b3c2959eb9fd778bdacba7d5556e1837086a6cb23","keyword":"token efficiency","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9ff62cc37cd2aba60410eac6aa23ead2a4eabf338c0e8baa0ad1c9d7d6153769","keyword":"artificial intelligence","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9ff62cc37cd2aba60410eac6aa23ead2a4eabf338c0e8baa0ad1c9d7d6153769","keyword":"interest rates","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9ff62cc37cd2aba60410eac6aa23ead2a4eabf338c0e8baa0ad1c9d7d6153769","keyword":"stock market","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9ff62cc37cd2aba60410eac6aa23ead2a4eabf338c0e8baa0ad1c9d7d6153769","keyword":"401k","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"9ff62cc37cd2aba60410eac6aa23ead2a4eabf338c0e8baa0ad1c9d7d6153769","keyword":"wall street","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2514ecb42f7f4328044f5374f8fa9b9cac93697de82a94ce2d2fa3f6d34463eb","keyword":"ai agents","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2514ecb42f7f4328044f5374f8fa9b9cac93697de82a94ce2d2fa3f6d34463eb","keyword":"micro businesses","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2514ecb42f7f4328044f5374f8fa9b9cac93697de82a94ce2d2fa3f6d34463eb","keyword":"grokbot","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2514ecb42f7f4328044f5374f8fa9b9cac93697de82a94ce2d2fa3f6d34463eb","keyword":"agentic workflow","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2514ecb42f7f4328044f5374f8fa9b9cac93697de82a94ce2d2fa3f6d34463eb","keyword":"automation","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"466c414c7d384c6055b5c2a770ab3b119387cafcff143eeed66069160e714c5c","keyword":"ai prototyping","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"466c414c7d384c6055b5c2a770ab3b119387cafcff143eeed66069160e714c5c","keyword":"model specializer","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"466c414c7d384c6055b5c2a770ab3b119387cafcff143eeed66069160e714c5c","keyword":"health bioscience","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"466c414c7d384c6055b5c2a770ab3b119387cafcff143eeed66069160e714c5c","keyword":"machine learning","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"eca82ec3e06b68e297af4d57ff94f6d5968b52dfd5895b349f925fa9e60d9b97","keyword":"machine ethics podcast","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"eca82ec3e06b68e297af4d57ff94f6d5968b52dfd5895b349f925fa9e60d9b97","keyword":"ai delusion","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"eca82ec3e06b68e297af4d57ff94f6d5968b52dfd5895b349f925fa9e60d9b97","keyword":"autonomous algorithms","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"eca82ec3e06b68e297af4d57ff94f6d5968b52dfd5895b349f925fa9e60d9b97","keyword":"artificial intelligence","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"669450cfc257e6bed463512880d989f16ab8c684a79768a9e70f4ce2fac7b3d5","keyword":"grok","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"669450cfc257e6bed463512880d989f16ab8c684a79768a9e70f4ce2fac7b3d5","keyword":"day-trading","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"669450cfc257e6bed463512880d989f16ab8c684a79768a9e70f4ce2fac7b3d5","keyword":"market democratisation","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"669450cfc257e6bed463512880d989f16ab8c684a79768a9e70f4ce2fac7b3d5","keyword":"artificial intelligence","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"669450cfc257e6bed463512880d989f16ab8c684a79768a9e70f4ce2fac7b3d5","keyword":"finance","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b940bfd562adeaaa83e45fcf1b8f4e92e05f5072ea2806cbbf0f5b41da20ddf","keyword":"anthropic","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b940bfd562adeaaa83e45fcf1b8f4e92e05f5072ea2806cbbf0f5b41da20ddf","keyword":"biology","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b940bfd562adeaaa83e45fcf1b8f4e92e05f5072ea2806cbbf0f5b41da20ddf","keyword":"claude","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b940bfd562adeaaa83e45fcf1b8f4e92e05f5072ea2806cbbf0f5b41da20ddf","keyword":"scientific research","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"1b940bfd562adeaaa83e45fcf1b8f4e92e05f5072ea2806cbbf0f5b41da20ddf","keyword":"funding","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"databricks","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"unity ontology","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"open source","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"context layer","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"enterprise agents","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"genie","rank":6,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
+{"item_id":"2b2dd9dec0e6a7d8e4fd01347cbfcada2fd6524c7db1a0a3d1c85341c1314484","keyword":"artificial intelligence","rank":7,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-18T18:02:56+00:00"}
