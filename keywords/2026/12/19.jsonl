@@ -369,3 +369,27 @@
 {"item_id":"f680e50ab51c04b95f7a3792ee175d3c39b078d52c558d906bea058f165e04bb","keyword":"donald trump","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T17:31:49+00:00"}
 {"item_id":"f680e50ab51c04b95f7a3792ee175d3c39b078d52c558d906bea058f165e04bb","keyword":"election","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T17:31:49+00:00"}
 {"item_id":"f680e50ab51c04b95f7a3792ee175d3c39b078d52c558d906bea058f165e04bb","keyword":"political turning point","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T17:31:49+00:00"}
+{"item_id":"2f64ce7e9c264b11c5133cccf8d497e9f0aee47c4d27672af1d48b2584c0d8b5","keyword":"artificial intelligence","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"2f64ce7e9c264b11c5133cccf8d497e9f0aee47c4d27672af1d48b2584c0d8b5","keyword":"ai prompts","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"2f64ce7e9c264b11c5133cccf8d497e9f0aee47c4d27672af1d48b2584c0d8b5","keyword":"ai decision making","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"2f64ce7e9c264b11c5133cccf8d497e9f0aee47c4d27672af1d48b2584c0d8b5","keyword":"llm summarization","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"615defea56eadfb0955068d6f592526721119e9b38df189dbe1415a929d8770d","keyword":"chatgpt","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"615defea56eadfb0955068d6f592526721119e9b38df189dbe1415a929d8770d","keyword":"claude","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"615defea56eadfb0955068d6f592526721119e9b38df189dbe1415a929d8770d","keyword":"ai habits","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"615defea56eadfb0955068d6f592526721119e9b38df189dbe1415a929d8770d","keyword":"ai strategy","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"615defea56eadfb0955068d6f592526721119e9b38df189dbe1415a929d8770d","keyword":"productivity","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"98fcd3ce7512ff4656574e27553e8a0394d0bc000e25785ab0bc506917688b18","keyword":"anthropic","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"98fcd3ce7512ff4656574e27553e8a0394d0bc000e25785ab0bc506917688b18","keyword":"ai research","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"98fcd3ce7512ff4656574e27553e8a0394d0bc000e25785ab0bc506917688b18","keyword":"ai safety","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"98fcd3ce7512ff4656574e27553e8a0394d0bc000e25785ab0bc506917688b18","keyword":"ai competition","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"faa","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"air traffic control","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"smart system","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"ai rollout","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"aviation safety","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"a97272e97b41ab5d108bc576ef31e89a4487ccdbac89af4165750ecc4077b179","keyword":"whistleblower","rank":6,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"78007f40db7767781acd288e671cb446d689f1f3523de65bfa99b14b00e33992","keyword":"kling 4.5","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"78007f40db7767781acd288e671cb446d689f1f3523de65bfa99b14b00e33992","keyword":"ai video","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"78007f40db7767781acd288e671cb446d689f1f3523de65bfa99b14b00e33992","keyword":"anime studio","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"78007f40db7767781acd288e671cb446d689f1f3523de65bfa99b14b00e33992","keyword":"claude","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
+{"item_id":"78007f40db7767781acd288e671cb446d689f1f3523de65bfa99b14b00e33992","keyword":"ai startups","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-19T21:57:13+00:00"}
