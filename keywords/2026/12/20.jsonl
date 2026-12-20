@@ -241,3 +241,24 @@
 {"item_id":"d47180ed806af7b6bbcb9e6295ae6f176539df0386cadff71dd35a4cd5070665","keyword":"snl","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T17:40:39+00:00"}
 {"item_id":"d47180ed806af7b6bbcb9e6295ae6f176539df0386cadff71dd35a4cd5070665","keyword":"ai guardrails","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T17:40:39+00:00"}
 {"item_id":"d47180ed806af7b6bbcb9e6295ae6f176539df0386cadff71dd35a4cd5070665","keyword":"artificial intelligence","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T17:40:39+00:00"}
+{"item_id":"aa57894ab97eafbc405c6e807a953b3af896a3bc74b2cf5d829bc5e6bcc69164","keyword":"china ai industry","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"aa57894ab97eafbc405c6e807a953b3af896a3bc74b2cf5d829bc5e6bcc69164","keyword":"artificial intelligence","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"aa57894ab97eafbc405c6e807a953b3af896a3bc74b2cf5d829bc5e6bcc69164","keyword":"us china tech race","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"aa57894ab97eafbc405c6e807a953b3af896a3bc74b2cf5d829bc5e6bcc69164","keyword":"ai models","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"ad002ab38b55a34fd182f9ad1554bd61be606f5added76c1a24f1918e1867f7b","keyword":"ai presentations","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"ad002ab38b55a34fd182f9ad1554bd61be606f5added76c1a24f1918e1867f7b","keyword":"brand guidelines","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"ad002ab38b55a34fd182f9ad1554bd61be606f5added76c1a24f1918e1867f7b","keyword":"ai tools","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"ad002ab38b55a34fd182f9ad1554bd61be606f5added76c1a24f1918e1867f7b","keyword":"presentation decks","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"36f6bd1818893c999882ab2e0ef3915eebcad556f091888d5a6c215f5970eac9","keyword":"us senate","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"36f6bd1818893c999882ab2e0ef3915eebcad556f091888d5a6c215f5970eac9","keyword":"chip export controls","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"36f6bd1818893c999882ab2e0ef3915eebcad556f091888d5a6c215f5970eac9","keyword":"semiconductors","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"36f6bd1818893c999882ab2e0ef3915eebcad556f091888d5a6c215f5970eac9","keyword":"us congress","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"3257d25b32139c3aeccbc87649b99853c6fba04275378a1ad04526ea5d482ee7","keyword":"anthropic","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"3257d25b32139c3aeccbc87649b99853c6fba04275378a1ad04526ea5d482ee7","keyword":"claude code","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"3257d25b32139c3aeccbc87649b99853c6fba04275378a1ad04526ea5d482ee7","keyword":"ai agents","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"3257d25b32139c3aeccbc87649b99853c6fba04275378a1ad04526ea5d482ee7","keyword":"lex fridman podcast","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"3257d25b32139c3aeccbc87649b99853c6fba04275378a1ad04526ea5d482ee7","keyword":"programming","rank":5,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"dcd663b8c7faff39784ef9a4413e0b66dc86265999436f552e3d97e5a2f4360f","keyword":"dune","rank":1,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"dcd663b8c7faff39784ef9a4413e0b66dc86265999436f552e3d97e5a2f4360f","keyword":"artificial intelligence","rank":2,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"dcd663b8c7faff39784ef9a4413e0b66dc86265999436f552e3d97e5a2f4360f","keyword":"human creativity","rank":3,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
+{"item_id":"dcd663b8c7faff39784ef9a4413e0b66dc86265999436f552e3d97e5a2f4360f","keyword":"filmmaking","rank":4,"method":"llm","model":"gemini-3.5-flash-lite","extracted_at":"2026-12-20T22:12:18+00:00"}
