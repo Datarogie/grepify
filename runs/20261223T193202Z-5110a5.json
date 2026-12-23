@@ -1,0 +1,18 @@
+{
+  "run_id": "20261223T193202Z-5110a5",
+  "command": "extract",
+  "started_at": "2026-12-23T19:32:02+00:00",
+  "finished_at": "2026-12-23T19:32:35+00:00",
+  "ok": true,
+  "counts": {
+    "items_selected": 75,
+    "batches_total": 3,
+    "batches_llm": 3,
+    "batches_fallback": 0,
+    "keywords_written": 293,
+    "keywords_muted": 0,
+    "items_no_keywords": 0
+  },
+  "durations_ms": {},
+  "notes": []
+}
